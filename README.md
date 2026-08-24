@@ -1,8 +1,7 @@
 <div align="center">
 
-<a href="https://github.com/lamar0112">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Hei%2C+jeg+er+Lamar+%F0%9F%91%8B;Frontend+%26+Mobile+Development-student;Bygger+Android-apper+%2B+Unity-spill+%2B+webapper" alt="Typing SVG" />
-</a>
+# Hei, jeg er Lamar 👋
+### Frontend & Mobile Development-student · Bygger Android-apper, Unity-spill og webapper
 
 </div>
 
@@ -107,6 +106,9 @@ Jeg er bachelorstudent i **Frontend and Mobile Development** ved **Høyskolen Kr
 
 <div align="center">
 
-📫 **lamarsadiqi1@hotmail.com** · 🎓 Høyskolen Kristiania, Frontend and Mobile Development
+<a href="mailto:lamarsadiqi1@hotmail.com"><img src="https://img.shields.io/badge/Email-lamarsadiqi1%40hotmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/lamarsadiqi-37439a3a5"><img src="https://img.shields.io/badge/LinkedIn-Lamar_Sadiqi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+
+🎓 Høyskolen Kristiania · Frontend and Mobile Development
 
 </div>
