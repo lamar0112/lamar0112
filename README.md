@@ -7,7 +7,9 @@
 
 ### Om meg
 
-Jeg er bachelorstudent i **Frontend and Mobile Development** ved **Høyskolen Kristiania** (5. semester). Jeg liker best å bygge ting som faktisk kjører — Android-apper, spill i Unity, og webapper — og lærer mest av å ferdigstille prosjekter fra start til slutt.
+Jeg studerer **frontend- og mobilutvikling ved Høyskolen Kristiania** i Oslo og forventer å fullføre bacheloren sommeren 2027. Jeg bygger løsninger for web, iOS og Android. I den individuelle iOS-eksamenen lagde jeg Waypoint, en reisedagbok med kart og GPS-innsjekk i SwiftUI. I gruppeprosjektet ChallengeResolver brukte vi React Native og Expo til stedsbaserte utfordringer. Se prosjektlenkene nedenfor for kode og beskrivelser av gruppearbeidet.
+
+
 
 - 🎓 Sterkest i **Android Programming** og **Innovation and Prototyping**
 - 🌐 Solid i **Web Development** og **Interaction Design**
