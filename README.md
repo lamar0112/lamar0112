@@ -1,19 +1,19 @@
 <div align="center">
 
 # Hei, jeg er Lamar 👋
-### Frontend & Mobile Development-student · Bygger Android-apper, Unity-spill og webapper
+### Student i frontend- og mobilutvikling · Lager apper for iOS og Android og webapper
 
 </div>
 
 ### Om meg
 
-Jeg studerer **frontend- og mobilutvikling ved Høyskolen Kristiania** i Oslo og forventer å fullføre bacheloren sommeren 2027. Jeg bygger løsninger for web, iOS og Android. I den individuelle iOS-eksamenen lagde jeg Waypoint, en reisedagbok med kart og GPS-innsjekk i SwiftUI. I gruppeprosjektet ChallengeResolver brukte vi React Native og Expo til stedsbaserte utfordringer. Se prosjektlenkene nedenfor for kode og beskrivelser av gruppearbeidet.
+Jeg studerer **frontend- og mobilutvikling ved Høyskolen Kristiania** i Oslo og forventer å fullføre bacheloren sommeren 2027. Jeg bygger løsninger for web, iOS og Android. Mitt eget iOS-prosjekt er Waypoint, en reisedagbok med kart og GPS-innsjekk i SwiftUI. I gruppeprosjektet ChallengeResolver brukte vi React Native og Expo til stedsbaserte utfordringer. Se prosjektlenkene nedenfor for kode og beskrivelser av gruppearbeidet.
 
 
 
-- 🎓 Sterkest i **Android Programming** og **Innovation and Prototyping**
-- 🌐 Solid i **Web Development** og **Interaction Design**
-- 📌 Alle repoene under er reelle skole-/eksamensprosjekter — se hver README for detaljer om hva som faktisk er gjort
+- 🎓 Sterkest i **Android-programmering** og **innovasjon og prototyping**
+- 🌐 God i **webutvikling** og **interaksjonsdesign**
+- 📌 Repoene under er skoleprosjekter. Hver README sier hva som er gruppearbeid og hva jeg gjorde selv
 - 📫 Nå du meg på **lamarsadiqi1@hotmail.com**
 
 <br/>
@@ -53,14 +53,14 @@ Jeg studerer **frontend- og mobilutvikling ved Høyskolen Kristiania** i Oslo og
 <tr>
 <td width="50%" valign="top">
 
-**📱 [AnimeApp — Android](https://github.com/lamar0112/EksamenAndroidProgrammeringLSA)**
-<br/>Android-app i Kotlin/Compose med MVVM, Retrofit og Room. PGR208-eksamen.
+**📱 [AnimeApp — Android](https://github.com/lamar0112/AnimeApp-Android)**
+<br/>Android-app i Kotlin/Compose med MVVM, Retrofit og Room. Gruppeprosjekt i PGR208.
 
 </td>
 <td width="50%" valign="top">
 
-**🧟 [Cartoon Zombies — Unity](https://github.com/lamar0112/CartoonZombiesEksamen)**
-<br/>3D zombie-spill med fiende-AI, bølge-spawning og kjøretøy. PG2202-eksamen.
+**🧟 [Cartoon Zombies — Unity](https://github.com/lamar0112/CartoonZombies-Unity)**
+<br/>3D zombie-spill med fiende-AI, bølge-spawning og kjøretøy. Gruppeprosjekt i PG2202.
 
 </td>
 </tr>
@@ -73,8 +73,8 @@ Jeg studerer **frontend- og mobilutvikling ved Høyskolen Kristiania** i Oslo og
 </td>
 <td width="50%" valign="top">
 
-**⚽ [Sports World — Fullstack](https://github.com/lamar0112/EksamenWebUtvikling)**
-<br/>React + TypeScript frontend mot et ASP.NET Core-API. DS3103-eksamen.
+**⚽ [Sports World — Fullstack](https://github.com/lamar0112/SportsWorld-Fullstack)**
+<br/>React + TypeScript frontend mot et ASP.NET Core-API. Gruppeprosjekt i DS3103.
 
 </td>
 </tr>
@@ -86,7 +86,7 @@ Jeg studerer **frontend- og mobilutvikling ved Høyskolen Kristiania** i Oslo og
 
 - 🎮 [UnityMario — "Chaos Quest 3D"](https://github.com/lamar0112/UnityMario) — selvstendig 3D-plattformer laget for å øve på Unity/C#
 - 🎮 [ExamUnityGame](https://github.com/lamar0112/ExamUnityGame) — selvstendig 3-banes Unity-prosjekt
-- ☕ [ScrapyardApp](https://github.com/lamar0112/ScrapyardApp) — Java-konsollapp med arv/polymorfi og databaselag, PGR112-eksamen
+- ☕ [ScrapyardApp](https://github.com/lamar0112/ScrapyardApp) — Java-konsollapp med arv/polymorfi og databaselag, eget prosjekt i PGR112
 - 🏖️ [Hawaii Postkort](https://lamar0112.github.io/HawaiiPostkort/) — animert CSS-postkort, PRO105-gruppeprosjekt
 
 </details>
@@ -106,6 +106,6 @@ Jeg studerer **frontend- og mobilutvikling ved Høyskolen Kristiania** i Oslo og
 <a href="mailto:lamarsadiqi1@hotmail.com"><img src="https://img.shields.io/badge/Email-lamarsadiqi1%40hotmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/lamar-sadiqi-37439a3a5/"><img src="https://img.shields.io/badge/LinkedIn-Lamar_Sadiqi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-🎓 Høyskolen Kristiania · Frontend and Mobile Development
+🎓 Høyskolen Kristiania · Frontend- og mobilutvikling
 
 </div>
