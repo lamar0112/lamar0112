@@ -21,6 +21,7 @@ Jeg studerer **frontend- og mobilutvikling ved Høyskolen Kristiania** i Oslo og
 ### Teknologier
 
 <p>
+  <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" />
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
@@ -31,6 +32,8 @@ Jeg studerer **frontend- og mobilutvikling ved Høyskolen Kristiania** i Oslo og
 </p>
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
@@ -53,13 +56,13 @@ Jeg studerer **frontend- og mobilutvikling ved Høyskolen Kristiania** i Oslo og
 <tr>
 <td width="50%" valign="top">
 
-**📱 [AnimeApp — Android](https://github.com/lamar0112/AnimeApp-Android)**
+**📱 [AnimeApp (Android)](https://github.com/lamar0112/AnimeApp-Android)**
 <br/>Android-app i Kotlin/Compose med MVVM, Retrofit og Room. Gruppeprosjekt i PGR208.
 
 </td>
 <td width="50%" valign="top">
 
-**🧟 [Cartoon Zombies — Unity](https://github.com/lamar0112/CartoonZombies-Unity)**
+**🧟 [Cartoon Zombies (Unity)](https://github.com/lamar0112/CartoonZombies-Unity)**
 <br/>3D zombie-spill med fiende-AI, bølge-spawning og kjøretøy. Gruppeprosjekt i PG2202.
 
 </td>
@@ -67,13 +70,12 @@ Jeg studerer **frontend- og mobilutvikling ved Høyskolen Kristiania** i Oslo og
 <tr>
 <td width="50%" valign="top">
 
-**🗺️ [Norsk Natur- og Friluftskart](https://github.com/kristiania-kws2100-2026/kws2100-exam-lamar0112)**
-<br/>React + OpenLayers + egen backend (Hono/PostGIS) med 16 000+ dyreobservasjoner. [Live demo](https://kristiania-kws2100-2026.github.io/kws2100-exam-lamar0112/)
-
+**📍 [Waypoint (iOS)](https://github.com/lamar0112/Waypoint-iOS)**
+<br/>Reisedagbok for iPhone med kart og GPS-innsjekk i SwiftUI, MapKit og SwiftData. Eget prosjekt i PG5602.
 </td>
 <td width="50%" valign="top">
 
-**⚽ [Sports World — Fullstack](https://github.com/lamar0112/SportsWorld-Fullstack)**
+**⚽ [Sports World (fullstack)](https://github.com/lamar0112/SportsWorld-Fullstack)**
 <br/>React + TypeScript frontend mot et ASP.NET Core-API. Gruppeprosjekt i DS3103.
 
 </td>
@@ -84,10 +86,10 @@ Jeg studerer **frontend- og mobilutvikling ved Høyskolen Kristiania** i Oslo og
 <summary>Flere prosjekter</summary>
 <br/>
 
-- 🎮 [UnityMario — "Chaos Quest 3D"](https://github.com/lamar0112/UnityMario) — selvstendig 3D-plattformer laget for å øve på Unity/C#
-- 🎮 [ExamUnityGame](https://github.com/lamar0112/ExamUnityGame) — selvstendig 3-banes Unity-prosjekt
-- ☕ [ScrapyardApp](https://github.com/lamar0112/ScrapyardApp) — Java-konsollapp med arv/polymorfi og databaselag, eget prosjekt i PGR112
-- 🏖️ [Hawaii Postkort](https://lamar0112.github.io/HawaiiPostkort/) — animert CSS-postkort, PRO105-gruppeprosjekt
+- 🎮 [UnityMario ("Chaos Quest 3D")](https://github.com/lamar0112/UnityMario): selvstendig 3D-plattformer laget for å øve på Unity/C#
+- 🎮 [ExamUnityGame](https://github.com/lamar0112/ExamUnityGame): selvstendig 3-banes Unity-prosjekt
+- ☕ [ScrapyardApp](https://github.com/lamar0112/ScrapyardApp): Java-konsollapp med arv/polymorfi og databaselag, eget prosjekt i PGR112
+- 🏖️ [Hawaii Postkort](https://lamar0112.github.io/HawaiiPostkort/): animert CSS-postkort, PRO105-gruppeprosjekt
 
 </details>
 
